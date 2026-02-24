@@ -1,0 +1,35 @@
+{
+    "manifest_version": 3,
+    "name": "Crom-Pet Connector",
+    "description": "Alimenta seu Crom-Pet quando você usa seus serviços",
+    "version": "0.1.0",
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ],
+    "host_permissions": [
+        "http://localhost:13370/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_title": "Crom-Pet Connector"
+    }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crom-Pet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="pet-container">
+    <!-- Pet principal -->
+    <div id="pet" class="pet idle" data-status="idle">
+      <span class="pet-emoji">🙂</span>
+      <span class="pet-icon">🚀</span>
+      <div class="pet-particles"></div>
+    </div>
+
+    <!-- Info bar -->
+    <div id="info-bar">
+      <span id="pet-name">Crom-Pet</span>
+      <span id="pet-level">Lv.1</span>
+    </div>
+
+    <!-- XP bar -->
+    <div id="xp-bar">
+      <div id="xp-fill"></div>
+    </div>
+
+    <!-- Status indicator -->
+    <div id="status-dot"></div>
+  </div>
+
+  <script src="pet.js"></script>
+</body>
+</html>

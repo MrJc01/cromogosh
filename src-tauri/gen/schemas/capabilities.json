@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Capability for the main pet window","local":true,"windows":["pet"],"permissions":["core:default","core:event:default","core:event:allow-listen","core:event:allow-emit","shell:allow-open"]}}
